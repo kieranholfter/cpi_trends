@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# renv (if you use it)
+renv/library/
+renv/staging/
+
+# database
+db/*.sqlite
+data/processed/
+
+# System files
+.DS_Store
+
+.env
